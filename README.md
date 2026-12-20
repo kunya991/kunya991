@@ -1,6 +1,6 @@
 # Hi, I'm Kuanysh
 
-I build web applications with **Python and Django**. I'm learning **Go** to build backend services, and I'm interested in computer vision and data analysis.
+I build web applications with **Python and Django**. I write **Go** every day. My interests include backend services, computer vision and data analysis.
 
 ## FaceTrack · Employee attendance system
 
@@ -12,7 +12,7 @@ One case I want to test is a shift that starts at 22:00 and ends at 06:00 the ne
 
 - 🐍 **Python and Django** — web applications, authentication and role-based access
 - 🗃️ **SQLite** — storing and querying application data
-- 🧩 **Go** — practising algorithms and learning backend development
+- 🧩 **Go** — daily coding and algorithmic problem solving
 - 📊 **pandas and NumPy** — exploring datasets
 
 [Browse my repositories](https://github.com/kunya991?tab=repositories) · [GitHub activity](https://github.com/kunya991#js-contribution-activity-description)
