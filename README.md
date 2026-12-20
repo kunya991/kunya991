@@ -1,18 +1,19 @@
-# Hi, I'm Kuanysh
+# Kuanysh
 
-I build web applications with **Python and Django**. I write **Go** every day. My interests include backend services, computer vision and data analysis.
+Backend developer working with **Python** and **Go**. My focus is on web applications, authentication and role-based access control.
 
-## FaceTrack · Employee attendance system
+## FaceTrack
 
-I built a Django application that lets employees sign in with facial recognition and record the start and end of each shift. Administrators can review attendance records in a separate interface.
+**Employee attendance system** · Python, Django
 
-One case I want to test is a shift that starts at 22:00 and ends at 06:00 the next day. The system should count eight hours. I also plan to test which records employees and administrators can access.
+I built a Django application that lets employees sign in with facial recognition and record the start and end of each shift. Administrators review attendance records through a separate admin interface.
 
-## Tools and languages
+## Technical stack
 
-- 🐍 **Python and Django** — web applications, authentication and role-based access
-- 🗃️ **SQLite** — storing and querying application data
-- 🧩 **Go** — daily coding and algorithmic problem solving
-- 📊 **pandas and NumPy** — exploring datasets
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, Go, Django |
+| Databases | SQLite |
+| Data analysis | pandas, NumPy |
 
-[Browse my repositories](https://github.com/kunya991?tab=repositories) · [GitHub activity](https://github.com/kunya991#js-contribution-activity-description)
+[Repositories](https://github.com/kunya991?tab=repositories) · [Contribution history](https://github.com/kunya991#js-contribution-activity-description)
